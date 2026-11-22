@@ -1,0 +1,247 @@
+[
+  {
+    "brand_name": "Dolo 650",
+    "generic_name": "Paracetamol Tablets IP 650mg",
+    "active_ingredients": "Paracetamol 650 mg",
+    "strength": "650 mg",
+    "dosage_form": "Tablet",
+    "manufacturer": "Micro Labs Ltd",
+    "product_category": "Analgesic / Antipyretic",
+    "description": "Dolo 650 contains paracetamol, an effective and widely prescribed analgesic (pain reliever) and antipyretic (fever reducer). It acts centrally to inhibit prostaglandin synthesis.",
+    "uses": "Treatment of mild-to-moderate pain including headache, musculoskeletal pain, toothache, and symptomatic relief of pyrexia (fever).",
+    "storage_info": "Store protected from light and moisture at a temperature not exceeding 30°C. Keep out of reach of children.",
+    "warnings": "Taking more than daily dose of 4000 mg may cause serious liver damage or allergic reactions (swelling of face, mouth, throat, difficulty in breathing, itching or rash). Avoid alcohol consumption while taking this medication.",
+    "known_identifiers": "8901236012457, DOLO-650-ML",
+    "barcode": "8901236012457",
+    "source_url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/Approved-Drugs/",
+    "source_type": "CDSCO / Indian Pharmacopoeia Commission (IPC)",
+    "references": [
+      {
+        "document_title": "Paracetamol IP Monograph",
+        "content": "Official standards: Paracetamol (Acetaminophen) tablets must contain not less than 95.0 per cent and not more than 105.0 per cent of stated amount of paracetamol. Packaging must carry clear batch number, manufacturing license, expiry date not exceeding 36 months from manufacture, and scheduled drug warning if formulated with combinations.",
+        "source_name": "Indian Pharmacopoeia (IP)"
+      },
+      {
+        "document_title": "Clinical Pharmacology & Safety Profile",
+        "content": "Max single dose for adults is 1000 mg; maximum daily dose is 4000 mg across all formulations. Hepatotoxicity risk increases sharply with hepatic impairment or chronic alcoholism. Concomitant use with other paracetamol-containing products is contraindicated.",
+        "source_name": "National Formulary of India"
+      }
+    ]
+  },
+  {
+    "brand_name": "Augmentin 625 Duo",
+    "generic_name": "Amoxicillin and Potassium Clavulanate Tablets IP",
+    "active_ingredients": "Amoxicillin Trihydrate Eq. to Amoxicillin 500 mg, Potassium Clavulanate Diluted Eq. to Clavulanic Acid 125 mg",
+    "strength": "625 mg (500mg + 125mg)",
+    "dosage_form": "Tablet",
+    "manufacturer": "GlaxoSmithKline Pharmaceuticals Ltd (GSK)",
+    "product_category": "Antibiotic (Penicillin / Beta-lactamase inhibitor)",
+    "description": "Augmentin 625 Duo is a broad-spectrum antibacterial combination consisting of amoxicillin and clavulanate potassium, preventing bacterial resistance by beta-lactamase enzymes.",
+    "uses": "Bacterial infections of the respiratory tract (sinusitis, bronchitis, pneumonia), urinary tract, skin and soft tissue, and dental infections.",
+    "storage_info": "Store protected from moisture at a temperature not exceeding 25°C. Desiccant sachet must remain in the strip/bottle until complete consumption.",
+    "warnings": "Contraindicated in patients with history of penicillin hypersensitivity or amoxicillin/clavulanate-associated jaundice. Finish the prescribed course completely to avoid antibiotic resistance.",
+    "known_identifiers": "8901067005118, AUG-625-GSK",
+    "barcode": "8901067005118",
+    "source_url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/Approved-Drugs/",
+    "source_type": "CDSCO / British Pharmacopoeia / IP",
+    "references": [
+      {
+        "document_title": "Amoxicillin & Clavulanate IP/BP Monograph",
+        "content": "Packaging requirement: Alu-Alu blister or moisture-impermeable strip. Clavulanate potassium is extremely hygroscopic; exposed tablets degrade rapidly. Tamper evident seal and Schedule H1 prescription warning mandatory on carton.",
+        "source_name": "Central Drugs Standard Control Organization (CDSCO)"
+      }
+    ]
+  },
+  {
+    "brand_name": "Azithral 500",
+    "generic_name": "Azithromycin Tablets IP 500mg",
+    "active_ingredients": "Azithromycin Dihydrate Eq. to Anhydrous Azithromycin 500 mg",
+    "strength": "500 mg",
+    "dosage_form": "Tablet",
+    "manufacturer": "Alembic Pharmaceuticals Ltd",
+    "product_category": "Antibiotic (Macrolide)",
+    "description": "Azithral 500 is a macrolide antibiotic that inhibits bacterial protein synthesis by binding to the 50S ribosomal subunit.",
+    "uses": "Upper and lower respiratory tract infections, acute otitis media, community acquired pneumonia, and genital ulcer diseases.",
+    "storage_info": "Store below 30°C in a dry place. Protect from direct sunlight and moisture.",
+    "warnings": "Schedule H1 Prescription Drug. Warning: Prolongation of QT interval has been reported in susceptible patients. Do not take with aluminium or magnesium containing antacids concurrently.",
+    "known_identifiers": "8901208003412, AZI-500-ALM",
+    "barcode": "8901208003412",
+    "source_url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/Approved-Drugs/",
+    "source_type": "CDSCO / IP",
+    "references": [
+      {
+        "document_title": "Macrolide Antibiotic Regulatory Standard",
+        "content": "Schedule H1 drug: Packaging must bear a red vertical warning strip on the left side of the label stating Schedule H1 Prescription Drug - Warning: It is dangerous to take this preparation except in accordance with the medical advice.",
+        "source_name": "Drugs and Cosmetics Rules 1945 (India)"
+      }
+    ]
+  },
+  {
+    "brand_name": "Glycomet 500",
+    "generic_name": "Metformin Hydrochloride Tablets IP 500mg",
+    "active_ingredients": "Metformin Hydrochloride 500 mg",
+    "strength": "500 mg",
+    "dosage_form": "Tablet",
+    "manufacturer": "USV Private Limited",
+    "product_category": "Antidiabetic (Biguanide)",
+    "description": "Glycomet 500 decreases hepatic glucose production, decreases intestinal absorption of glucose, and improves insulin sensitivity by increasing peripheral glucose uptake and utilization.",
+    "uses": "First-line pharmacological treatment of type 2 diabetes mellitus, particularly in overweight individuals.",
+    "storage_info": "Store at room temperature not exceeding 25°C to 30°C. Protect from moisture and direct light.",
+    "warnings": "Risk of lactic acidosis, a rare but severe metabolic complication. Renal function monitoring is required before initiation and at least annually thereafter.",
+    "known_identifiers": "8901117002011, GLYCO-500-USV",
+    "barcode": "8901117002011",
+    "source_url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/Approved-Drugs/",
+    "source_type": "CDSCO / IP",
+    "references": [
+      {
+        "document_title": "Metformin Hydrochloride Reference Standard",
+        "content": "White crystalline powder pressed into biconvex unscored/scored tablets. Expiry period is standard 36 months from date of manufacture.",
+        "source_name": "Indian Pharmacopoeia"
+      }
+    ]
+  },
+  {
+    "brand_name": "Pan 40",
+    "generic_name": "Pantoprazole Gastro-resistant Tablets IP 40mg",
+    "active_ingredients": "Pantoprazole Sodium Sesquihydrate Eq. to Pantoprazole 40 mg",
+    "strength": "40 mg",
+    "dosage_form": "Tablet (Enteric Coated)",
+    "manufacturer": "Alkem Laboratories Ltd",
+    "product_category": "Proton Pump Inhibitor (PPI)",
+    "description": "Pan 40 is a proton pump inhibitor that suppresses gastric acid secretion by specific inhibition of the H+/K+-ATPase enzyme system at the secretory surface of the gastric parietal cell.",
+    "uses": "Gastroesophageal reflux disease (GERD), peptic ulcer disease, Zollinger-Ellison syndrome, and prevention of NSAID-induced ulcers.",
+    "storage_info": "Store below 25°C in a dry place. Protect from light. Tablets must be swallowed whole, not crushed or chewed.",
+    "warnings": "Long-term usage (>1 year) may increase the risk of bone fractures and hypomagnesemia. Enteric coating prevents degradation by stomach acid.",
+    "known_identifiers": "8901505001221, PAN-40-ALK",
+    "barcode": "8901505001221",
+    "source_url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/Approved-Drugs/",
+    "source_type": "CDSCO / IP",
+    "references": [
+      {
+        "document_title": "Enteric-Coated Formulation Standards",
+        "content": "Tablets are film or enteric coated to resist gastric fluids and release active pantoprazole in intestinal alkaline environment.",
+        "source_name": "Indian Pharmacopoeia"
+      }
+    ]
+  },
+  {
+    "brand_name": "Atorva 10",
+    "generic_name": "Atorvastatin Calcium Tablets IP 10mg",
+    "active_ingredients": "Atorvastatin Calcium Trihydrate Eq. to Atorvastatin 10 mg",
+    "strength": "10 mg",
+    "dosage_form": "Tablet",
+    "manufacturer": "Zydus Healthcare Ltd",
+    "product_category": "Antihyperlipidemic (HMG-CoA Reductase Inhibitor)",
+    "description": "Atorva 10 is a synthetic lipid-lowering agent that competitively inhibits 3-hydroxy-3-methylglutaryl-coenzyme A (HMG-CoA) reductase, catalyzing the rate-limiting step in cholesterol biosynthesis.",
+    "uses": "Reduction of elevated total cholesterol, LDL-C, apolipoprotein B, and triglycerides in primary hypercholesterolemia and mixed dyslipidemia.",
+    "storage_info": "Store at temperature not exceeding 25°C. Protect from moisture and direct sunlight.",
+    "warnings": "Contraindicated in active liver disease or unexplained persistent elevations in hepatic transaminases. Discontinue immediately if muscle pain or tenderness occurs.",
+    "known_identifiers": "8901244005889, ATOR-10-ZYD",
+    "barcode": "8901244005889",
+    "source_url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/Approved-Drugs/",
+    "source_type": "CDSCO / IP",
+    "references": [
+      {
+        "document_title": "Atorvastatin Regulatory Assessment",
+        "content": "Lipid-lowering statin; requires liver enzyme surveillance. Packaging blister foil standard: Alu-Alu.",
+        "source_name": "National Formulary of India"
+      }
+    ]
+  },
+  {
+    "brand_name": "Cetzine 10",
+    "generic_name": "Cetirizine Hydrochloride Tablets IP 10mg",
+    "active_ingredients": "Cetirizine Hydrochloride 10 mg",
+    "strength": "10 mg",
+    "dosage_form": "Tablet",
+    "manufacturer": "Dr. Reddy's Laboratories Ltd",
+    "product_category": "Antihistamine (Second Generation)",
+    "description": "Cetzine 10 is a selective peripheral H1-receptor antagonist with negligible central nervous system penetration at recommended therapeutic doses.",
+    "uses": "Relief of symptoms associated with seasonal and perennial allergic rhinitis, allergic conjunctivitis, and chronic idiopathic urticaria.",
+    "storage_info": "Store in a dry place below 30°C. Protect from light.",
+    "warnings": "May cause mild somnolence in sensitive individuals. Caution when operating machinery or driving vehicles.",
+    "known_identifiers": "8901148002931, CETZ-10-DRL",
+    "barcode": "8901148002931",
+    "source_url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/Approved-Drugs/",
+    "source_type": "CDSCO / IP",
+    "references": [
+      {
+        "document_title": "Cetirizine Hydrochloride Pharmacopeial Standard",
+        "content": "Second-generation antihistaminic agent. Assay requirement: 98.0% - 102.0%.",
+        "source_name": "Indian Pharmacopoeia"
+      }
+    ]
+  },
+  {
+    "brand_name": "Telma 40",
+    "generic_name": "Telmisartan Tablets IP 40mg",
+    "active_ingredients": "Telmisartan 40 mg",
+    "strength": "40 mg",
+    "dosage_form": "Tablet",
+    "manufacturer": "Glenmark Pharmaceuticals Ltd",
+    "product_category": "Antihypertensive (Angiotensin II Receptor Blocker - ARB)",
+    "description": "Telma 40 selectively blocks the binding of angiotensin II to the AT1 receptor in vascular smooth muscle and the adrenal gland, causing vasodilation and reducing blood pressure.",
+    "uses": "Essential hypertension in adults; reduction of cardiovascular morbidity in patients with manifest atherothrombotic cardiovascular disease.",
+    "storage_info": "Store protected from moisture at a temperature not exceeding 30°C. Dispense in original moisture-resistant packaging.",
+    "warnings": "Contraindicated in pregnancy (causes fetal renal toxicity). Monitor serum potassium and creatinine in patients with renal impairment.",
+    "known_identifiers": "8901186001944, TELM-40-GLN",
+    "barcode": "8901186001944",
+    "source_url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/Approved-Drugs/",
+    "source_type": "CDSCO / IP",
+    "references": [
+      {
+        "document_title": "Telmisartan Monograph & Packaging Criteria",
+        "content": "Telmisartan tablets are highly hygroscopic; exposure to air causes rapid softening. Packaging must be Alu-Alu blister with intact integrity.",
+        "source_name": "CDSCO / IP"
+      }
+    ]
+  },
+  {
+    "brand_name": "Brufen 400",
+    "generic_name": "Ibuprofen Tablets IP 400mg",
+    "active_ingredients": "Ibuprofen 400 mg",
+    "strength": "400 mg",
+    "dosage_form": "Tablet (Sugar/Film Coated)",
+    "manufacturer": "Abbott India Limited",
+    "product_category": "NSAID (Non-steroidal Anti-inflammatory)",
+    "description": "Brufen 400 is a propionic acid derivative non-steroidal anti-inflammatory drug (NSAID) with analgesic, antipyretic, and anti-inflammatory properties through COX inhibition.",
+    "uses": "Rheumatoid arthritis, osteoarthritis, dysmenorrhea, musculoskeletal pain, and acute inflammatory conditions.",
+    "storage_info": "Store below 25°C in a dry place. Protect from excessive heat and direct sunlight.",
+    "warnings": "Use lowest effective dose for shortest duration. Risk of gastrointestinal ulceration, bleeding, or perforation. Take after meals.",
+    "known_identifiers": "8901038002109, BRUF-400-ABT",
+    "barcode": "8901038002109",
+    "source_url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/Approved-Drugs/",
+    "source_type": "CDSCO / IP",
+    "references": [
+      {
+        "document_title": "NSAID Class Warning and Labeling Directives",
+        "content": "Statutory warning: Not to be given to children under 12 years of age except on medical advice. Not recommended in 3rd trimester of pregnancy.",
+        "source_name": "Indian Drug Standards Authority"
+      }
+    ]
+  },
+  {
+    "brand_name": "Montair LC",
+    "generic_name": "Montelukast Sodium and Levocetirizine Hydrochloride Tablets",
+    "active_ingredients": "Montelukast Sodium Eq. to Montelukast 10 mg, Levocetirizine Dihydrochloride 5 mg",
+    "strength": "10 mg + 5 mg",
+    "dosage_form": "Tablet",
+    "manufacturer": "Cipla Ltd",
+    "product_category": "Antiasthmatic / Antiallergic",
+    "description": "Montair LC combines montelukast (a selective leukotriene receptor antagonist) and levocetirizine (an H1-receptor antihistamine) for dual pathway allergic airway control.",
+    "uses": "Management of allergic rhinitis with or without coexisting asthma; chronic allergic cough and airway inflammation.",
+    "storage_info": "Store protected from light and moisture at a temperature not exceeding 25°C.",
+    "warnings": "Neuropsychiatric events (abnormal dreams, mood changes) have been reported with montelukast. Consult physician if behavioral changes occur.",
+    "known_identifiers": "8901117024102, MONT-LC-CIP",
+    "barcode": "8901117024102",
+    "source_url": "https://cdsco.gov.in/opencms/opencms/en/Drugs/Approved-Drugs/",
+    "source_type": "CDSCO / IP",
+    "references": [
+      {
+        "document_title": "Leukotriene Receptor Antagonist Safety Guidelines",
+        "content": "Prescription Schedule H medicine. Must display manufacturer batch, manufacturing date, and expiry date.",
+        "source_name": "Central Drugs Standard Control Organization (CDSCO)"
+      }
+    ]
+  }
+]

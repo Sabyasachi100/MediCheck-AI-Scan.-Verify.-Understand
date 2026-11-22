@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+:root {
+  --background: #F5F8FC;
+  --foreground: #123047;
+  --card: #FFFFFF;
+  --navy: #123047;
+  --navy-light: #1A3E5C;
+  --navy-dark: #0A1C2B;
+  --teal: #20B8A6;
+  --teal-light: #E6FAF8;
+  --teal-dark: #14877A;
+  --light-blue: #DCEAFF;
+  --border: #E2E8F0;
+  --muted: #64748B;
+  --radius: 0.875rem;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  min-height: 100vh;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* Glass & Card styles */
+.med-card {
+  background: #FFFFFF;
+  border: 1px solid #E5E9F2;
+  border-radius: 1rem;
+  box-shadow: 0 2px 8px -2px rgba(18, 48, 71, 0.05), 0 1px 3px -1px rgba(18, 48, 71, 0.03);
+}
+
+.med-card-hover {
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.med-card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px -5px rgba(18, 48, 71, 0.08), 0 8px 10px -6px rgba(18, 48, 71, 0.04);
+  border-color: #CBD5E1;
+}
+
+/* Shimmer animation for loading states */
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+.animate-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+.animate-shimmer::after {
+  position: absolute;
+  top: 0; right: 0; bottom: 0; left: 0;
+  transform: translateX(-100%);
+  background-image: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0,
+    rgba(255, 255, 255, 0.4) 20%,
+    rgba(255, 255, 255, 0.7) 60%,
+    rgba(255, 255, 255, 0)
+  );
+  animation: shimmer 1.5s infinite;
+  content: '';
+}
