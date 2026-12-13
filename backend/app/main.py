@@ -57,3 +57,12 @@ def root():
         "docs_url": "/docs",
         "api_v1": settings.API_V1_PREFIX
     }
+
+
+@app.get("/health")
+def health_check():
+    return {
+        "status": "healthy",
+        "service": settings.APP_NAME,
+        "version": settings.APP_VERSION,
+    }

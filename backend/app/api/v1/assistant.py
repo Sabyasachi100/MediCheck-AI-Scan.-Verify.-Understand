@@ -4,6 +4,7 @@ from fastapi import APIRouter, Depends, HTTPException, Header, status
 from sqlalchemy.orm import Session
 from sqlalchemy import desc
 from app.core.database import get_db
+from app.core.config import settings
 from app.models import ChatSession, ChatMessage, User
 from app.schemas import ChatSessionOut, ChatMessageOut, ChatMessageRequest
 from app.api.deps import get_current_user_optional

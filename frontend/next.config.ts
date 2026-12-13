@@ -1,7 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  distDir: ".build",
+  ...(process.platform === "win32" && process.env.NODE_ENV === "development"
+    ? { distDir: ".build" }
+    : {}),
   typescript: {
     ignoreBuildErrors: false,
   },

@@ -1,3 +1,4 @@
+import json
 import os
 from typing import List
 from dotenv import load_dotenv
@@ -8,6 +9,26 @@ if os.path.exists(root_env):
     load_dotenv(root_env)
 else:
     load_dotenv()
+
+
+def _parse_cors_origins() -> List[str]:
+    raw = os.getenv("CORS_ORIGINS", "").strip()
+    if raw:
+        if raw.startswith("["):
+            try:
+                parsed = json.loads(raw)
+                if isinstance(parsed, list):
+                    return [str(x).strip() for x in parsed if str(x).strip()]
+            except Exception:
+                pass
+        return [x.strip() for x in raw.split(",") if x.strip()]
+    return [
+        "http://localhost:3000",
+        "http://127.0.0.1:3000",
+        "http://localhost:8000",
+        "http://127.0.0.1:8000",
+        "*"
+    ]
 
 
 class Settings:
@@ -21,18 +42,15 @@ class Settings:
     ALGORITHM: str = os.getenv("ALGORITHM", "HS256")
     ACCESS_TOKEN_EXPIRE_MINUTES: int = int(os.getenv("ACCESS_TOKEN_EXPIRE_MINUTES", str(60 * 24 * 7)))
 
-    # Database: Supports SQLite for zero-config Windows execution, PostgreSQL for Docker/Prod
+    # Database: Supports SQLite for zero-config Windows execution, PostgreSQL for Render/Neon/Docker
     _default_db = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../../medicheck.db")).replace("\\", "/")
-    DATABASE_URL: str = os.getenv("DATABASE_URL", f"sqlite:///{_default_db}")
+    _raw_db_url = os.getenv("DATABASE_URL", f"sqlite:///{_default_db}").strip()
+    if _raw_db_url.startswith("postgres://"):
+        _raw_db_url = _raw_db_url.replace("postgres://", "postgresql://", 1)
+    DATABASE_URL: str = _raw_db_url
 
     # CORS
-    CORS_ORIGINS: List[str] = [
-        "http://localhost:3000",
-        "http://127.0.0.1:3000",
-        "http://localhost:8000",
-        "http://127.0.0.1:8000",
-        "*"
-    ]
+    CORS_ORIGINS: List[str] = _parse_cors_origins()
 
     # File Uploads
     UPLOAD_DIR: str = os.getenv(
