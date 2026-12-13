@@ -44,7 +44,7 @@ class Settings:
 
     # Database: Supports SQLite for zero-config Windows execution, PostgreSQL for Render/Neon/Docker
     _default_db = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../../medicheck.db")).replace("\\", "/")
-    _raw_db_url = os.getenv("DATABASE_URL", f"sqlite:///{_default_db}").strip()
+    _raw_db_url = os.getenv("DATABASE_URL", f"sqlite:///{_default_db}").strip().strip("'\"")
     if _raw_db_url.startswith("postgres://"):
         _raw_db_url = _raw_db_url.replace("postgres://", "postgresql://", 1)
     DATABASE_URL: str = _raw_db_url
